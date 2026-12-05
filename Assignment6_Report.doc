@@ -1,0 +1,73 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 6 - REST API Development Report</title>
+  <style>
+    body { font-family: Calibri, Arial, sans-serif; line-height: 1.5; color: #222; }
+    h1 { color: #245b7a; border-bottom: 2px solid #245b7a; padding-bottom: 4px; }
+    h2 { color: #245b7a; margin-top: 18px; }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+    th, td { border: 1px solid #999; padding: 6px 10px; text-align: left; }
+    th { background-color: #e8f0f6; }
+    pre { background: #f4f4f4; padding: 10px; border: 1px solid #ddd; font-family: Consolas, monospace; }
+  </style>
+</head>
+<body>
+  <h1>Assignment 6: REST API Development with MongoDB &amp; Postman</h1>
+  <p><strong>Name:</strong> Sakshi Walunj<br>
+  <strong>Tech Stack:</strong> Node.js, Express.js, MongoDB Atlas (Mongoose), HTML, CSS, JavaScript</p>
+
+  <h2>1. Problem Statement</h2>
+  <p>Design, develop, and deploy a RESTful Web Service using Node.js, Express.js, and MongoDB to perform CRUD (Create, Read, Update, Delete) operations on application data, and test all API endpoints using Postman.</p>
+
+  <h2>2. Project Structure</h2>
+  <ul>
+    <li><b>server.js</b> — Express server, middleware, MongoDB Atlas connection, and static UI serving</li>
+    <li><b>models/Student.js</b> — Mongoose schema with field validation</li>
+    <li><b>routes/studentRoutes.js</b> — RESTful CRUD routes with error handling</li>
+    <li><b>public/</b> — Responsive frontend UI (index.html, style.css, script.js)</li>
+  </ul>
+
+  <h2>3. API Endpoints</h2>
+  <table>
+    <tr><th>Operation</th><th>Method</th><th>Endpoint</th><th>Status Codes</th></tr>
+    <tr><td>Create Student</td><td>POST</td><td>/api/students</td><td>201, 400, 500</td></tr>
+    <tr><td>Get All Students</td><td>GET</td><td>/api/students</td><td>200, 500</td></tr>
+    <tr><td>Get Student by ID</td><td>GET</td><td>/api/students/:id</td><td>200, 400, 404</td></tr>
+    <tr><td>Update Student</td><td>PUT</td><td>/api/students/:id</td><td>200, 400, 404</td></tr>
+    <tr><td>Delete Student</td><td>DELETE</td><td>/api/students/:id</td><td>200, 400, 404</td></tr>
+  </table>
+
+  <h2>4. Sample Request Body (POST / PUT)</h2>
+  <pre>{
+  "name": "Sakshi Walunj",
+  "email": "sakshi@example.com",
+  "course": "Full Stack Development",
+  "age": 21
+}</pre>
+
+  <h2>5. Screenshots</h2>
+  <p><b>5.1 Postman — POST /api/students (Create):</b></p>
+  <p><i>[Paste screenshot here]</i></p>
+
+  <p><b>5.2 Postman — GET /api/students (Read):</b></p>
+  <p><i>[Paste screenshot here]</i></p>
+
+  <p><b>5.3 Postman — PUT /api/students/:id (Update):</b></p>
+  <p><i>[Paste screenshot here]</i></p>
+
+  <p><b>5.4 Postman — DELETE /api/students/:id (Delete):</b></p>
+  <p><i>[Paste screenshot here]</i></p>
+
+  <p><b>5.5 Frontend UI (Browser):</b></p>
+  <p><i>[Paste screenshot here]</i></p>
+
+  <p><b>5.6 MongoDB Atlas (Saved Collection):</b></p>
+  <p><i>[Paste screenshot here]</i></p>
+
+  <p><b>5.7 Live Deployed URL (Render):</b></p>
+  <p><i>[Paste screenshot here]</i></p>
+</body>
+</html>

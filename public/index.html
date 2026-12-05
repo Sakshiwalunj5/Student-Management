@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management - REST API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Student Management</h1>
+    <p class="subtitle">REST API with Node.js, Express & MongoDB</p>
+
+    <form id="studentForm" class="card">
+      <h2 id="formTitle">Add New Student</h2>
+      <input type="hidden" id="studentId">
+
+      <div class="form-grid">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+        <input type="text" id="course" placeholder="Course (e.g. BCA, MCA)" required>
+        <input type="number" id="age" placeholder="Age (15 - 100)" min="15" max="100" required>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" id="submitBtn">Add Student</button>
+        <button type="button" id="cancelBtn" class="secondary hidden">Cancel</button>
+      </div>
+      <p id="statusMsg" class="status-msg"></p>
+    </form>
+
+    <div class="card">
+      <div class="list-header">
+        <h2>All Students (<span id="studentCount">0</span>)</h2>
+        <button id="refreshBtn" class="secondary">Refresh</button>
+      </div>
+      <div id="studentList" class="student-list"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
